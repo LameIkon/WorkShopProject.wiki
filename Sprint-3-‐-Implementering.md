@@ -1,6 +1,6 @@
 Implementering
 
-Der er itereret ændringer vedrørende pileretning og givet indikation for hvor mange associationer elementerne kan have.
+Der er itereret vedrørende pileretning og givet indikation for hvor mange associationer elementerne kan have.
 
 ![image](https://github.com/LameIkon/WorkShopProject/assets/144024830/c3c039e7-6749-46cb-a867-1775d81cea9c)
 
